@@ -227,7 +227,7 @@
         TIMEOUT: "https://images.plurk.com/5Kg5s6ebU2vHDTBJ2ReXFn.gif"
     };
 
-    let currentMinutes = 0, initialMinutes = 0, currentButtons = [], timerInterval, timeLeft = 30;
+    let currentMinutes = 0, initialMinutes = 0, currentButtons = [], timerInterval, timeLeft = 20;
     let isTransitioning = false, isGameOver = false;
     const LIMIT = 720;
 
@@ -326,9 +326,9 @@
 
     function startTimer() {
         clearInterval(timerInterval);
-        timeLeft = 30;
+        timeLeft = 20;
         const timerDisplay = document.getElementById('countdown-timer');
-        timerDisplay.innerText = "30";
+        timerDisplay.innerText = "20";
         timerInterval = setInterval(() => {
             timeLeft--;
             timerDisplay.innerText = timeLeft.toString().padStart(2, '0');
@@ -417,4 +417,5 @@
     };
 </script>
 </body>
+
 </html>
